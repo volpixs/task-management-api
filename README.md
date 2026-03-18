@@ -1,19 +1,27 @@
-# TaskManagementApi (.NET 10)
+# 🚀 Task Management API (.NET 10)
 
-Projeto pronto em .NET 10 com:
-- ASP.NET Core Web API
+API de gerenciamento de tarefas desenvolvida com ASP.NET Core Web API.
+
+## 📌 Funcionalidades
+
+- 🔐 Registro de usuário
+- 🔑 Login com autenticação JWT
+- 📋 CRUD de tarefas
+- 🔎 Listagem e consulta de tarefas
+- 📊 Controle de status
+- 📄 Documentação com Swagger
+
+## 🛠 Tecnologias
+
+- ASP.NET Core (.NET 10)
+- Entity Framework Core
 - SQLite
-- JWT
-- Swagger
-- Cadastro/login
-- CRUD de tarefas
+- JWT Bearer Authentication
+- BCrypt
+- Swagger / OpenAPI
 
-## Como rodar
-1. Abra o arquivo `TaskManagementApi.csproj` no Visual Studio.
-2. Aguarde restaurar os pacotes.
-3. Rode com `Ctrl + F5`.
-4. Abra `/swagger`.
+## ▶️ Como executar
 
-## Observação
-O banco SQLite é criado automaticamente na primeira execução com `EnsureCreated()`.
-Não precisa rodar migration.
+1. Clone o repositório:
+```bash
+git clone https://github.com/volpixs/task-management-api.git
